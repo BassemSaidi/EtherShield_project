@@ -1,0 +1,12 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  forge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: foundry-rs/foundry-toolchain@v1
+      - run: |
+          for d in wael-mansour/phase-*; do
+            if [ -f "$d/foundry.toml" ]; then (cd "$d" && forge test -vv) || exit 1; fi
+          done
