@@ -1,0 +1,21 @@
+Compiler run successful!
+
+Ran 3 tests for test/exploit/SignatureReplayExploit.t.sol:SignatureReplayExploitTest
+[PASS] test_Exploit_SameSignatureUsedTwice() (gas: 144196)
+[PASS] test_NormalUse_GivesPointsOnce() (gas: 80852)
+[PASS] test_WrongSigner_IsRejected() (gas: 55660)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 2.37ms (4.29ms CPU time)
+
+Ran 9 tests for test/regression/SignatureReplayRegression.t.sol:SignatureReplayRegressionTest
+[PASS] test_ExpiredSignature_IsRejected() (gas: 57111)
+[PASS] test_FirstUse_IsAccepted() (gas: 118226)
+[PASS] test_ModifiedAmount_IsRejected() (gas: 62219)
+[PASS] test_NewSignature_IsAccepted() (gas: 170757)
+[PASS] test_OtherChain_IsRejected() (gas: 63500)
+[PASS] test_OtherContract_IsRejected() (gas: 1290159)
+[PASS] test_ReplayWithNewNonce_IsRejected() (gas: 140906)
+[PASS] test_Replay_IsRejected() (gas: 139221)
+[PASS] test_WrongSigner_IsRejected() (gas: 64689)
+Suite result: ok. 9 passed; 0 failed; 0 skipped; finished in 2.58ms (9.90ms CPU time)
+
+Ran 2 test suites in 27.52ms (4.95ms CPU time): 12 tests passed, 0 failed, 0 skipped (12 total tests)

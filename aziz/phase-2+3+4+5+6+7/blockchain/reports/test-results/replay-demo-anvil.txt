@@ -1,0 +1,43 @@
+Compiling 2 files with Solc 0.8.28
+Solc 0.8.28 finished in 783.81ms
+Compiler run successful!
+Script ran successfully.
+
+== Logs ==
+  Points autorises par Alice   : 100
+  Contrat vulnerable, apres rejeu : 200
+  Contrat corrige, apres rejeu    : 100
+  Rejeu sur le contrat corrige    : Nonce invalide
+  Adresse vulnerable : 0x5FbDB2315678afecb367f032d93F642f64180aa3
+  Adresse corrigee   : 0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512
+  Adresse de Bob     : 0x1D96F2f6BeF1202E4Ce1Ff6Dad0c2CB002861d3e
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 31337
+
+Estimated max fee per gas: 2.000000001 gwei
+Estimated base fee per gas: 1 gwei
+Estimated max priority fee per gas: 0.000000001 gwei
+
+Estimated total gas used for script: 2586744
+
+Estimated amount required: 0.005173488002586744 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Deployed contracts (chain 31337):
+  ReplayRegistry        0x5FbDB2315678afecb367f032d93F642f64180aa3
+  SecureSignedRegistry  0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512
+
+Transactions saved to: E:/4EME/S1/BLOCCHAINE/project/EtherShield_project/aziz/phase-2+3+4+5+6+7/blockchain\broadcast\DemoReplay.s.sol\31337\run-latest.json
+
+Sensitive values saved to: E:/4EME/S1/BLOCCHAINE/project/EtherShield_project/aziz/phase-2+3+4+5+6+7/blockchain/cache\DemoReplay.s.sol\31337\run-latest.json
+
