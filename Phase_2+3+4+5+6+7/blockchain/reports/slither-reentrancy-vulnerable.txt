@@ -1,0 +1,25 @@
+commit: non enregistre (execution du 2026-12-25 dans un environnement de test, pas sur le PC d'Aymen ; a relancer apres le commit)
+slither: 0.11.6
+commande: slither src/vulnerable/ReentrancyVault.sol
+Multiple frameworks detected: Foundry, solc, Solc-json. Using Foundry (highest priority). Use --compile-force-framework to override.
+'forge clean' running (wd: /tmp/w/build/aymen/Phase_2+3+4+5+6+7/blockchain)
+'forge config --json' running
+'forge build --build-info --deny never src/vulnerable/ReentrancyVault.sol' running (wd: /tmp/w/build/aymen/Phase_2+3+4+5+6+7/blockchain)
+INFO:Detectors:
+Detector: reentrancy-eth
+Reentrancy in ReentrancyVault.withdraw() (src/vulnerable/ReentrancyVault.sol#15-24):
+	External calls:
+	- (ok,None) = msg.sender.call{value: amount}() (src/vulnerable/ReentrancyVault.sol#20)
+	State variables written after the call(s):
+	- credits[msg.sender] = 0 (src/vulnerable/ReentrancyVault.sol#23)
+	ReentrancyVault.credits (src/vulnerable/ReentrancyVault.sol#6) can be used in cross function reentrancies:
+	- ReentrancyVault.credits (src/vulnerable/ReentrancyVault.sol#6)
+	- ReentrancyVault.deposit() (src/vulnerable/ReentrancyVault.sol#11-13)
+	- ReentrancyVault.withdraw() (src/vulnerable/ReentrancyVault.sol#15-24)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#reentrancy-vulnerabilities-1
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in ReentrancyVault.withdraw() (src/vulnerable/ReentrancyVault.sol#15-24):
+	- (ok,None) = msg.sender.call{value: amount}() (src/vulnerable/ReentrancyVault.sol#20)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Slither:src/vulnerable/ReentrancyVault.sol analyzed (1 contracts with 102 detectors), 2 result(s) found

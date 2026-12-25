@@ -1,0 +1,52 @@
+commit: non enregistre (execution du 2026-12-25 dans un environnement de test, pas sur le PC d'Aymen ; a relancer apres le commit)
+forge: forge Version: 1.5.1-stable
+commande: forge test -vv
+
+Compiling 3 files with Solc 0.8.28
+Solc 0.8.28 finished in 495.44ms
+Compiler run successful!
+
+Ran 2 tests for test/learning/MiniBank.t.sol:MiniBankTest
+[PASS] test_CannotWithdrawMoreThanBalance() (gas: 14306)
+[PASS] test_DepositAndWithdraw() (gas: 51508)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 600.04µs (157.83µs CPU time)
+
+Ran 1 test for test/exploit/Reentrancy.t.sol:ReentrancyExploitTest
+[PASS] test_Exploit_DrainsVault() (gas: 185753)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 546.91µs (285.49µs CPU time)
+
+Ran 3 tests for test/regression/SecureVault.t.sol:SecureVaultTest
+[PASS] test_CannotWithdrawTwice() (gas: 69740)
+[PASS] test_NormalWithdrawStillWorks() (gas: 54172)
+[PASS] test_ReentrancyIsBlocked() (gas: 414460)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 385.86µs (199.29µs CPU time)
+
+Ran 2 tests for test/fuzz/SecureVault.fuzz.t.sol:SecureVaultFuzzTest
+[PASS] testFuzz_AttackerGetsOnlyItsStake(uint256,uint256) (runs: 256, μ: 699387, ~: 699902)
+[PASS] testFuzz_DepositThenWithdraw(uint96) (runs: 256, μ: 311103, ~: 311103)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 47.09ms (87.57ms CPU time)
+
+Ran 2 tests for test/invariant/SecureVault.invariant.t.sol:SecureVaultInvariantTest
+[PASS] invariant_Accounting() (runs: 64, calls: 2048, reverts: 0)
+
+╭--------------+----------+-------+---------+----------╮
+| Contract     | Selector | Calls | Reverts | Discards |
++======================================================+
+| VaultHandler | deposit  | 1009  | 0       | 0        |
+|--------------+----------+-------+---------+----------|
+| VaultHandler | withdraw | 1039  | 0       | 0        |
+╰--------------+----------+-------+---------+----------╯
+
+[PASS] invariant_BalanceEqualsCredits() (runs: 64, calls: 2048, reverts: 0)
+
+╭--------------+----------+-------+---------+----------╮
+| Contract     | Selector | Calls | Reverts | Discards |
++======================================================+
+| VaultHandler | deposit  | 995   | 0       | 0        |
+|--------------+----------+-------+---------+----------|
+| VaultHandler | withdraw | 1053  | 0       | 0        |
+╰--------------+----------+-------+---------+----------╯
+
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 121.20ms (209.86ms CPU time)
+
+Ran 5 test suites in 122.57ms (169.82ms CPU time): 10 tests passed, 0 failed, 0 skipped (10 total tests)

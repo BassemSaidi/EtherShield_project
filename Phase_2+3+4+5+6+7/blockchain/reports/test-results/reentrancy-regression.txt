@@ -1,0 +1,15 @@
+commit: non enregistre (execution du 2026-12-25 dans un environnement de test, pas sur le PC d'Aymen ; a relancer apres le commit)
+forge: forge Version: 1.5.1-stable
+commande: forge test --match-path test/regression/SecureVault.t.sol -vv
+
+Compiling 1 files with Solc 0.8.28
+Solc 0.8.28 finished in 411.27ms
+Compiler run successful!
+
+Ran 3 tests for test/regression/SecureVault.t.sol:SecureVaultTest
+[PASS] test_CannotWithdrawTwice() (gas: 69740)
+[PASS] test_NormalWithdrawStillWorks() (gas: 54172)
+[PASS] test_ReentrancyIsBlocked() (gas: 414460)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 709.05µs (506.26µs CPU time)
+
+Ran 1 test suite in 2.80ms (709.05µs CPU time): 3 tests passed, 0 failed, 0 skipped (3 total tests)
