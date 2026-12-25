@@ -1,26 +1,26 @@
-# Phase 2 - Transaction ordering and Denial of Service
+# Phase 2 - Ordre des transactions et déni de service
 
-## Transaction ordering (front-running / MEV)
-Pending transactions can be seen before they are included in a block, and whoever
-builds the block chooses their order. If the result of a function depends on who
-arrives first, someone who copies a pending transaction can get ahead of its author.
+## Ordre des transactions (front-running / MEV)
+Les transactions en attente sont visibles avant leur inclusion dans un bloc, et celui qui
+construit le bloc choisit leur ordre. Si le résultat d'une fonction dépend de qui arrive en
+premier, une personne qui copie une transaction en attente peut passer devant son auteur.
 
-Lab scenario (non-financial): the first account to submit the correct code becomes
-the winner. Alice sends the code; Mallory sees it, copies it and is executed first.
+Scénario de laboratoire (non financier) : le premier compte qui soumet le bon code devient
+le gagnant. Alice envoie le code ; Mallory le voit, le copie et est exécuté en premier.
 
-Defence: commit-reveal. Players first publish a hash bound to their account, the
-contract and the chain. They reveal the code only after commits are closed.
+Défense : commit-reveal. Les joueurs publient d'abord une empreinte liée à leur compte, au
+contrat et à la chaîne. Ils ne révèlent le code qu'après la clôture des engagements.
 
-## Denial of Service by external call
-A loop that pays several accounts in one transaction fails entirely if one of the
-calls fails and the failure reverts the transaction.
+## Déni de service par appel externe
+Une boucle qui paie plusieurs comptes dans une seule transaction échoue entièrement si l'un
+des appels échoue et que cet échec annule la transaction.
 
-Lab scenario: one recipient contract refuses ETH, so nobody gets paid.
+Scénario de laboratoire : un contrat destinataire refuse l'ETH, donc personne n'est payé.
 
-Defence: pull payments. Each recipient has a separate credit and withdraws it.
+Défense : paiements par retrait (pull payments). Chaque destinataire a un crédit séparé et le retire.
 
-## Actors
-| Scenario | Legitimate | Attacker | Property violated |
+## Acteurs
+| Scénario | Légitime | Attaquant | Propriété violée |
 |---|---|---|---|
-| Ordering | Alice | Mallory | The solver should be the winner |
-| DoS | Alice, Bob | Refusing contract | One recipient must not block the others |
+| Ordre | Alice | Mallory | Celui qui a résolu doit être le gagnant |
+| DoS | Alice, Bob | Contrat qui refuse | Un destinataire ne doit pas bloquer les autres |

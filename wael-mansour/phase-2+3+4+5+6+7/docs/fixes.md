@@ -1,12 +1,12 @@
-# Phase 5 - Fixes
+# Phase 5 - Corrections
 
 ## Front-running -> SecureCommitReveal
-Rule: a player can only reveal an answer they committed to before reveals started.
-The hash includes the player, the contract and the chain ID, so copying it is useless.
-Limits: between two honest players who both committed, reveal order still decides.
-A short or guessable code could be found from `codeHash`. A player who knows the code
-and commits in time can also compete.
+Règle : un joueur ne peut révéler qu'une réponse sur laquelle il s'est engagé avant le début des révélations.
+L'empreinte inclut le joueur, le contrat et l'identifiant de chaîne : la copier ne sert à rien.
+Limites : entre deux joueurs honnêtes qui se sont tous deux engagés, l'ordre des révélations décide encore.
+Un code court ou devinable pourrait être retrouvé à partir de `codeHash`. Un joueur qui connaît le code
+et s'engage à temps peut aussi concourir.
 
-## Denial of Service -> SecurePullPayments
-Rule: one recipient's failure must not affect another's payment.
-Limits: a recipient that always refuses keeps its own credit locked in the contract.
+## Déni de service -> SecurePullPayments
+Règle : l'échec d'un destinataire ne doit pas affecter le paiement d'un autre.
+Limites : un destinataire qui refuse toujours garde son propre crédit bloqué dans le contrat.

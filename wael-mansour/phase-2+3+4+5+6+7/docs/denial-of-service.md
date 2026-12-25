@@ -1,9 +1,9 @@
-# Denial of Service (DenialOfServicePayout)
+# Déni de service (DenialOfServicePayout)
 
-- Description: all recipients are paid in one loop.
-- Root cause: a single failed external call reverts the whole transaction.
-- Preconditions: one registered recipient refuses ETH.
-- Impact: no recipient can be paid and the funds stay locked (there is no removal function).
-- Severity: High (permanent blocking of funds).
-- Proof: `test_exploit_oneRecipientBlocksEveryone` - Alice and Bob receive 0, contract keeps 3 ether.
-- Limit: a very long list could also exceed the gas limit; this is not tested here.
+- Description : tous les destinataires sont payés dans une seule boucle.
+- Cause racine : un seul appel externe en échec annule toute la transaction.
+- Préconditions : un destinataire enregistré refuse l'ETH.
+- Impact : aucun destinataire ne peut être payé et les fonds restent bloqués (aucune fonction de retrait de la liste).
+- Sévérité : élevée (blocage permanent des fonds).
+- Preuve : `test_exploit_oneRecipientBlocksEveryone` - Alice et Bob reçoivent 0, le contrat garde 3 ethers.
+- Limite : une très longue liste pourrait aussi dépasser la limite de gas ; ce n'est pas testé ici.

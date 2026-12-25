@@ -1,19 +1,19 @@
-# Phase 4 - Audit of the E5 contracts (Slither 0.11.6)
+# Phase 4 - Audit des contrats E5 (Slither 0.11.6)
 
-Scope: Wael Mansour's four contracts only. Other modules were not reviewed.
-Audited commit: ae5855e (vulnerable), fixed contracts as committed in phase 5.
+Périmètre : uniquement les quatre contrats de Wael Mansour. Les autres modules n'ont pas été relus.
+Commit audité : ae5855e (versions vulnérables) ; contrats corrigés tels que commités en phase 5.
 
-Command: `slither . --filter-paths "test|src/fixed"` (or `"test|src/vulnerable"`), raw output in reports/.
+Commande : `slither . --filter-paths "test|src/fixed"` (ou `"test|src/vulnerable"`), sorties brutes dans reports/.
 
-| Contract | Finding | Severity | Status and reason |
+| Contrat | Alerte | Sévérité | Statut et justification |
 |---|---|---|---|
-| DenialOfServicePayout | calls-loop | High | Confirmed. One failing call blocks the batch (exploit test). |
-| DenialOfServicePayout | reentrancy-eth | Low | Slither rates it higher. `owed` is zeroed before the call, so no double payment was found. A re-entrant `addRecipient` is owner only. Not tested. |
-| DenialOfServicePayout | low-level-calls | Info | Intentional. The return value is checked. |
-| DenialOfServicePayout | cache-array-length | Info | Gas optimisation, not a security issue. |
-| SecureCommitReveal | timestamp (commit, reveal) | Low | Accepted. A block producer can shift the time slightly; lab windows are 1 hour. |
-| SecurePullPayments | low-level-calls | Info | Intentional. State updated first, return value checked. |
+| DenialOfServicePayout | calls-loop | Élevée | Confirmé. Un seul appel en échec bloque tout le lot (test d'exploitation). |
+| DenialOfServicePayout | reentrancy-eth | Faible | Slither la classe plus haut. `owed` est remis à zéro avant l'appel : aucun double paiement trouvé. Un `addRecipient` réentrant est réservé au propriétaire. Non testé. |
+| DenialOfServicePayout | low-level-calls | Information | Voulu. La valeur de retour est vérifiée. |
+| DenialOfServicePayout | cache-array-length | Information | Optimisation de gas, pas un problème de sécurité. |
+| SecureCommitReveal | timestamp (commit, reveal) | Faible | Accepté. Un producteur de blocs peut décaler légèrement le temps ; les fenêtres du laboratoire durent 1 heure. |
+| SecurePullPayments | low-level-calls | Information | Voulu. L'état est mis à jour d'abord, la valeur de retour est vérifiée. |
 
-## Not detected
-Slither reported nothing about ordering in FrontRunningSale. It is a design flaw,
-shown by the exploit test.
+## Non détecté
+Slither n'a rien signalé sur l'ordre des transactions dans FrontRunningSale. C'est un défaut de
+conception, montré par le test d'exploitation.

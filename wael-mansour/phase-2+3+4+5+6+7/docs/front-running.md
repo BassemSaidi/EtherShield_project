@@ -1,9 +1,9 @@
 # Front-running (FrontRunningSale)
 
-- Description: the first account to submit the right code wins.
-- Root cause: the answer is public while pending and the result depends on ordering.
-- Preconditions: attacker sees the pending transaction and gets ordered first.
-- Impact: the legitimate solver loses the ticket.
-- Severity: Medium (unfair result, no funds held by the contract).
-- Proof: `test_exploit_copiedTransactionWins` - winner is Mallory, Alice is rejected.
-- Limit: the test simulates the ordering by calling in that order; it does not run a real mempool.
+- Description : le premier compte qui soumet le bon code gagne.
+- Cause racine : la réponse est publique tant que la transaction est en attente et le résultat dépend de l'ordre.
+- Préconditions : l'attaquant voit la transaction en attente et est placé en premier.
+- Impact : la personne qui a légitimement résolu perd le ticket.
+- Sévérité : moyenne (résultat injuste, le contrat ne détient aucun fonds).
+- Preuve : `test_exploit_copiedTransactionWins` - le gagnant est Mallory, Alice est rejetée.
+- Limite : le test simule l'ordre en appelant dans cet ordre ; il ne fait pas tourner un vrai mempool.
