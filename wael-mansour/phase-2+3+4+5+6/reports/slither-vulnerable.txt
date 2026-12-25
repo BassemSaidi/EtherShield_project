@@ -1,0 +1,27 @@
+# Slither 0.11.6, contracts: vulnerable (run on Linux)
+INFO:Detectors:
+Detector: reentrancy-eth
+Reentrancy in DenialOfServicePayout.payAll() (src/vulnerable/DenialOfServicePayout.sol#23-32):
+	External calls:
+	- (ok,None) = recipient.call{value: amount}() (src/vulnerable/DenialOfServicePayout.sol#29)
+	State variables written after the call(s):
+	- owed[recipient] = 0 (src/vulnerable/DenialOfServicePayout.sol#28)
+	DenialOfServicePayout.owed (src/vulnerable/DenialOfServicePayout.sol#9) can be used in cross function reentrancies:
+	- DenialOfServicePayout.addRecipient(address) (src/vulnerable/DenialOfServicePayout.sol#15-20)
+	- DenialOfServicePayout.owed (src/vulnerable/DenialOfServicePayout.sol#9)
+	- DenialOfServicePayout.payAll() (src/vulnerable/DenialOfServicePayout.sol#23-32)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#reentrancy-vulnerabilities-1
+INFO:Detectors:
+Detector: calls-loop
+DenialOfServicePayout.payAll() (src/vulnerable/DenialOfServicePayout.sol#23-32) has external calls inside a loop: (ok,None) = recipient.call{value: amount}() (src/vulnerable/DenialOfServicePayout.sol#29)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation/#calls-inside-a-loop
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in DenialOfServicePayout.payAll() (src/vulnerable/DenialOfServicePayout.sol#23-32):
+	- (ok,None) = recipient.call{value: amount}() (src/vulnerable/DenialOfServicePayout.sol#29)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Detectors:
+Detector: cache-array-length
+Loop condition i < recipients.length (src/vulnerable/DenialOfServicePayout.sol#24) should use cached array length instead of referencing `length` member of the storage array.
+ Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#cache-array-length
+INFO:Slither:. analyzed (14 contracts with 102 detectors), 4 result(s) found
