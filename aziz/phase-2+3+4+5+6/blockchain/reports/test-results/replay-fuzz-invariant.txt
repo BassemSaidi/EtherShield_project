@@ -1,0 +1,47 @@
+Compiler run successful!
+
+Ran 3 tests for test/exploit/SignatureReplayExploit.t.sol:SignatureReplayExploitTest
+[PASS] test_Exploit_SameSignatureUsedTwice() (gas: 144196)
+[PASS] test_NormalUse_GivesPointsOnce() (gas: 80852)
+[PASS] test_WrongSigner_IsRejected() (gas: 55660)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 2.47ms (3.59ms CPU time)
+
+Ran 9 tests for test/regression/SignatureReplayRegression.t.sol:SignatureReplayRegressionTest
+[PASS] test_ExpiredSignature_IsRejected() (gas: 57111)
+[PASS] test_FirstUse_IsAccepted() (gas: 118226)
+[PASS] test_ModifiedAmount_IsRejected() (gas: 62219)
+[PASS] test_NewSignature_IsAccepted() (gas: 170757)
+[PASS] test_OtherChain_IsRejected() (gas: 63500)
+[PASS] test_OtherContract_IsRejected() (gas: 1290159)
+[PASS] test_ReplayWithNewNonce_IsRejected() (gas: 140906)
+[PASS] test_Replay_IsRejected() (gas: 139221)
+[PASS] test_WrongSigner_IsRejected() (gas: 64689)
+Suite result: ok. 9 passed; 0 failed; 0 skipped; finished in 2.90ms (7.50ms CPU time)
+
+Ran 5 tests for test/fuzz/SignatureReplayFuzz.t.sol:SignatureReplayFuzzTest
+[PASS] testFuzz_ExpiredIsRejected(address,uint256,uint256) (runs: 256, μ: 50027, ~: 50343)
+[PASS] testFuzz_ModifiedAmountIsRejected(address,uint256,uint256) (runs: 256, μ: 57523, ~: 57480)
+[PASS] testFuzz_SignatureWorksOnlyOnce(address,uint256,uint256) (runs: 256, μ: 140198, ~: 140498)
+[PASS] testFuzz_WrongNonceIsRejected(address,uint256,uint256) (runs: 256, μ: 49511, ~: 49586)
+[PASS] testFuzz_WrongSignerIsRejected(uint256,address,uint256) (runs: 256, μ: 58742, ~: 58658)
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 43.00ms (178.91ms CPU time)
+
+Ran 1 test for test/invariant/SignatureReplayInvariant.t.sol:SignatureReplayInvariantTest
+[PASS]
+SignatureReplayInvariantTest invariants:
+[PASS] invariant_NoReplaySucceeds
+[PASS] invariant_NonceEqualsSignaturesUsed
+[PASS] invariant_PointsEqualAuthorized
+ SignatureReplayInvariantTest invariants (runs: 64, calls: 4096, reverts: 0)
+
+╭---------------+----------+-------+---------+----------╮
+| Contract      | Selector | Calls | Reverts | Discards |
++=======================================================+
+| ReplayHandler | claim    | 2040  | 0       | 0        |
+|---------------+----------+-------+---------+----------|
+| ReplayHandler | replay   | 2056  | 0       | 0        |
+╰---------------+----------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 838.56ms (835.10ms CPU time)
+
+Ran 4 test suites in 843.68ms (886.93ms CPU time): 18 tests passed, 0 failed, 0 skipped (18 total tests)
