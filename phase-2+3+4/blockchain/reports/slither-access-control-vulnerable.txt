@@ -1,0 +1,44 @@
+Date UTC : 2026-12-25T16:59:34Z
+Commit   : hors dépôt Git - relancer après commit
+Slither  : 0.11.6
+Source   : 4e939ab82b732aca5646e7dc416f90605cbde630b0691fa886d987bb7c01b4e9  src/vulnerable/AccessControlRegistry.sol
+
+===== slither . --filter-paths lib/ --disable-color =====
+'forge clean' running (wd: /tmp/tmp.xnIu6DN0yd)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.xnIu6DN0yd)
+INFO:Slither:. analyzed (1 contracts with 102 detectors), 0 result(s) found
+(code de sortie : 0)
+
+===== slither . --print vars-and-auth --disable-color =====
+'forge clean' running (wd: /tmp/tmp.xnIu6DN0yd)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.xnIu6DN0yd)
+INFO:Printers:
+Contract AccessControlRegistry
++----------------------+--------------------------------+--------------------------+
+| Function             | State variables written        | Conditions on msg.sender |
++----------------------+--------------------------------+--------------------------+
+| constructor          | ['admin', 'criticalParameter'] | []                       |
+| setEditor            | ['isEditor']                   | ['msg.sender != admin']  |
+| setCriticalParameter | ['criticalParameter']          | []                       |
++----------------------+--------------------------------+--------------------------+
+
+INFO:Slither:. analyzed (1 contracts)
+(code de sortie : 0)
+
+===== slither . --print modifiers --disable-color =====
+'forge clean' running (wd: /tmp/tmp.xnIu6DN0yd)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.xnIu6DN0yd)
+INFO:Printers:
+Contract AccessControlRegistry
++----------------------+-----------+
+| Function             | Modifiers |
++----------------------+-----------+
+| constructor          | []        |
+| setEditor            | []        |
+| setCriticalParameter | []        |
++----------------------+-----------+
+INFO:Slither:. analyzed (1 contracts)
+(code de sortie : 0)

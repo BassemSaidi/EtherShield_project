@@ -1,0 +1,11 @@
+Mutation : onlyRole(EDITOR_ROLE) retiré (copie temporaire). Échecs ATTENDUS.
+regression : mutation DÉTECTÉE
+[FAIL: next call did not revert as expected] testRegression_AdminIsNotEditorByDefault() (gas: 41454)
+[FAIL: next call did not revert as expected] testRegression_RevokedRoleCannotEdit() (gas: 93361)
+[FAIL: next call did not revert as expected] testRegression_UnauthorizedAccountRejected() (gas: 41441)
+fuzz : mutation DÉTECTÉE
+[FAIL: next call did not revert as expected; counterexample: calldata=0x21249f8e000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[FAIL: next call did not revert as expected; counterexample: calldata=0x653e4910000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+[FAIL: next call did not revert as expected; counterexample: calldata=0xf6f5e5f8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+invariant : mutation DÉTECTÉE
+[FAIL: assertion failed: 1 != 0] invariant_OnlyEditorsChangeParameter

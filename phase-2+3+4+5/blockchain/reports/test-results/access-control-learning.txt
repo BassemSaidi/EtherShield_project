@@ -1,0 +1,23 @@
+Date UTC : 2026-12-25T16:59:34Z
+Commit   : hors dépôt Git - relancer après commit
+forge Version: 1.11.0
+Commit SHA: a85487150c92bfc121bd8e574288c60373253c0c
+SHA-256 des sources :
+120c9ff3af853db9cefac4123a4ca7b6dac0eea245a31b5220fb89c1d823c8c2  src/fixed/SecureRoleRegistry.sol
+4e939ab82b732aca5646e7dc416f90605cbde630b0691fa886d987bb7c01b4e9  src/vulnerable/AccessControlRegistry.sol
+13d4cef01d03d33c7b51ce5e634acc03b8df3ecb2d5c1e159044e9ebc6d95556  test/exploit/AccessControlExploit.t.sol
+332c592d2c84cc22549bd98d799538097c31f235990363b5553e6eb05fc9e00e  test/learning/MsgSenderRoles.t.sol
+27721c096533980d61f70ca073657f501cd8147afae3dac97b542ab7093a1d1d  test/regression/AccessControlRegression.t.sol
+Commande : forge test --match-path 'test/learning/MsgSenderRoles.t.sol' -vv
+
+No files changed, compilation skipped
+
+Ran 5 tests for test/learning/MsgSenderRoles.t.sol:MsgSenderRolesTest
+[PASS] test_DeployerIsOwner() (gas: 5652)
+[PASS] test_EditorCanSetValue() (gas: 58774)
+[PASS] test_MsgSenderIsTheDirectCaller() (gas: 175419)
+[PASS] test_OwnerIsNotImplicitlyEditor() (gas: 32087)
+[PASS] test_StrangerIsRejected() (gas: 37562)
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 1.76ms (752.72µs CPU time)
+
+Ran 1 test suite in 10.53ms (1.76ms CPU time): 5 tests passed, 0 failed, 0 skipped (5 total tests)
