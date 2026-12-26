@@ -17,12 +17,19 @@ Alice signe une autorisation de 100 points pour Bob. Le contrat vérifie qui a s
 - **Deadline :** limite la durée de validité.
 - **EIP-712 :** lie la signature à un contrat et à une blockchain.
 
-## 4. Audit Slither
+## 4. Audit Slither de mon module
 - **Contrat vulnérable :** 0 alerte. C'est un faux négatif, car Slither ne connaît pas notre règle.
 - **Contrat corrigé :** 1 alerte timestamp. C'est un faux positif, car une deadline doit utiliser l'heure du bloc.
 - **Conclusion :** un outil ne remplace pas la revue humaine et les tests.
 
-## 5. Limites
+## 5. Audit des six modules
+- **Contrats vulnérables :** 10 alertes. **Contrats corrigés :** 7 alertes, toutes expliquées.
+- **Slither a détecté 3 failles sur 6 :** Reentrancy, tx.origin et Denial of Service.
+- **Il a manqué les 3 autres :** Access Control, Signature Replay et Front-running. Ce sont des erreurs de logique : Slither ne connaît pas nos règles.
+- **Pourquoi reste-t-il des alertes après correction ?** Elles ne concernent pas les failles. Exemple : `call` est signalé, mais son résultat est vérifié.
+- **Critique ou élevée ?** Reentrancy est critique, car l'attaquant agit seul et vide le contrat. tx.origin est élevée, car il faut d'abord tromper le owner.
+
+## 6. Limites
 - Tests locaux, avec des comptes fictifs.
 - Si la clé privée d'Alice est volée, le nonce ne protège pas.
 - Les signatures d'un même compte doivent être utilisées dans l'ordre.

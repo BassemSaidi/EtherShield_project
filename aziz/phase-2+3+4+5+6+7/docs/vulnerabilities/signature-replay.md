@@ -3,8 +3,8 @@
 - **Responsable :** E4
 - **Relecteur :** E5
 - **Contrat vulnérable :** ReplayRegistry.sol
-- **Contrat corrigé :**  SecureSignedRegistry.sol
-- **Commit testé :** e3b1cd3
+- **Contrat corrigé :** SecureSignedRegistry.sol
+- **Commit testé :** e3b1cd3 (version vulnérable), 38eb9e4 (version corrigée)
 
 ## 1. Description
 Le contrat donne des points à un compte quand il reçoit une signature valide d'Alice. La même signature peut être utilisée plusieurs fois.
@@ -47,7 +47,12 @@ Bob obtient 200 points alors qu'Alice en a autorisé 100. Il peut répéter l'op
 - **Sortie complète :** blockchain/reports/test-results/replay-regression.txt
 - **Fuzzing :** 5 tests réussis, 256 essais chacun.
 - **Invariants :** 3 invariants respectés sur 4096 appels, aucun rejeu réussi.
+- **Autre contrat et autre blockchain :** signature refusée (test_OtherContract_IsRejected et test_OtherChain_IsRejected).
+- **Démo Anvil :** 200 points sur le contrat vulnérable, 100 sur le corrigé (blockchain/reports/test-results/replay-demo-anvil.txt).
 - **Suite complète :** 18 tests réussis, 0 échec (blockchain/reports/test-results/replay-fuzz-invariant.txt).
 
 ## 9. Limites
-Le test est exécuté localement avec des clés fictives. Il montre le rejeu sur le même contrat, pas sur un autre contrat ou une autre blockchain.
+- Les tests sont exécutés localement avec des clés fictives.
+- Le test d'exploitation montre le rejeu sur le même contrat. Le rejeu vers un autre contrat ou une autre blockchain est testé seulement sur la version corrigée, où il est refusé.
+- Si la clé privée d'Alice est volée, le nonce ne protège pas : le voleur peut signer de nouveaux messages.
+- Les signatures d'un même compte doivent être utilisées dans l'ordre des nonces.
