@@ -1,0 +1,149 @@
+Date UTC : 2026-12-25T16:59:38Z
+Commit   : hors dépôt Git - relancer après commit
+Slither  : 0.11.6
+Source   : 120c9ff3af853db9cefac4123a4ca7b6dac0eea245a31b5220fb89c1d823c8c2  src/fixed/SecureRoleRegistry.sol
+
+===== slither . --filter-paths lib/ --disable-color =====
+'forge clean' running (wd: /tmp/tmp.BTcpIPlLZl)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.BTcpIPlLZl)
+INFO:Slither:. analyzed (6 contracts with 102 detectors), 0 result(s) found
+(code de sortie : 0)
+
+===== slither . --print vars-and-auth --disable-color =====
+'forge clean' running (wd: /tmp/tmp.BTcpIPlLZl)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.BTcpIPlLZl)
+INFO:Printers:
+Contract AccessControl
++-------------------------------------+-------------------------+--------------------------+
+| Function                            | State variables written | Conditions on msg.sender |
++-------------------------------------+-------------------------+--------------------------+
+| supportsInterface                   | []                      | []                       |
+| supportsInterface                   | []                      | []                       |
+| hasRole                             | []                      | []                       |
+| getRoleAdmin                        | []                      | []                       |
+| grantRole                           | []                      | []                       |
+| revokeRole                          | []                      | []                       |
+| renounceRole                        | []                      | []                       |
+| _msgSender                          | []                      | []                       |
+| _msgData                            | []                      | []                       |
+| _contextSuffixLength                | []                      | []                       |
+| supportsInterface                   | []                      | []                       |
+| hasRole                             | []                      | []                       |
+| _checkRole                          | []                      | []                       |
+| _checkRole                          | []                      | []                       |
+| getRoleAdmin                        | []                      | []                       |
+| grantRole                           | ['_roles']              | []                       |
+| revokeRole                          | ['_roles']              | []                       |
+| renounceRole                        | ['_roles']              | []                       |
+| _setRoleAdmin                       | ['_roles']              | []                       |
+| _grantRole                          | ['_roles']              | []                       |
+| _revokeRole                         | ['_roles']              | []                       |
+| slitherConstructorConstantVariables | ['DEFAULT_ADMIN_ROLE']  | []                       |
++-------------------------------------+-------------------------+--------------------------+
+
+Contract IAccessControl
++--------------+-------------------------+--------------------------+
+| Function     | State variables written | Conditions on msg.sender |
++--------------+-------------------------+--------------------------+
+| hasRole      | []                      | []                       |
+| getRoleAdmin | []                      | []                       |
+| grantRole    | []                      | []                       |
+| revokeRole   | []                      | []                       |
+| renounceRole | []                      | []                       |
++--------------+-------------------------+--------------------------+
+
+Contract Context
++----------------------+-------------------------+--------------------------+
+| Function             | State variables written | Conditions on msg.sender |
++----------------------+-------------------------+--------------------------+
+| _msgSender           | []                      | []                       |
+| _msgData             | []                      | []                       |
+| _contextSuffixLength | []                      | []                       |
++----------------------+-------------------------+--------------------------+
+
+Contract ERC165
++-------------------+-------------------------+--------------------------+
+| Function          | State variables written | Conditions on msg.sender |
++-------------------+-------------------------+--------------------------+
+| supportsInterface | []                      | []                       |
+| supportsInterface | []                      | []                       |
++-------------------+-------------------------+--------------------------+
+
+Contract IERC165
++-------------------+-------------------------+--------------------------+
+| Function          | State variables written | Conditions on msg.sender |
++-------------------+-------------------------+--------------------------+
+| supportsInterface | []                      | []                       |
++-------------------+-------------------------+--------------------------+
+
+Contract SecureRoleRegistry
++-------------------------------------+---------------------------------------+--------------------------+
+| Function                            | State variables written               | Conditions on msg.sender |
++-------------------------------------+---------------------------------------+--------------------------+
+| supportsInterface                   | []                                    | []                       |
+| hasRole                             | []                                    | []                       |
+| _checkRole                          | []                                    | []                       |
+| _checkRole                          | []                                    | []                       |
+| getRoleAdmin                        | []                                    | []                       |
+| grantRole                           | ['_roles']                            | []                       |
+| revokeRole                          | ['_roles']                            | []                       |
+| renounceRole                        | ['_roles']                            | []                       |
+| _setRoleAdmin                       | ['_roles']                            | []                       |
+| _grantRole                          | ['_roles']                            | []                       |
+| _revokeRole                         | ['_roles']                            | []                       |
+| supportsInterface                   | []                                    | []                       |
+| supportsInterface                   | []                                    | []                       |
+| hasRole                             | []                                    | []                       |
+| getRoleAdmin                        | []                                    | []                       |
+| grantRole                           | []                                    | []                       |
+| revokeRole                          | []                                    | []                       |
+| renounceRole                        | []                                    | []                       |
+| _msgSender                          | []                                    | []                       |
+| _msgData                            | []                                    | []                       |
+| _contextSuffixLength                | []                                    | []                       |
+| constructor                         | ['_roles', 'criticalParameter']       | []                       |
+| setCriticalParameter                | ['criticalParameter']                 | []                       |
+| slitherConstructorConstantVariables | ['DEFAULT_ADMIN_ROLE', 'EDITOR_ROLE'] | []                       |
++-------------------------------------+---------------------------------------+--------------------------+
+
+INFO:Slither:. analyzed (6 contracts)
+(code de sortie : 0)
+
+===== slither . --print modifiers --disable-color =====
+'forge clean' running (wd: /tmp/tmp.BTcpIPlLZl)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.BTcpIPlLZl)
+INFO:Printers:
+Contract SecureRoleRegistry
++-------------------------------------+--------------+
+| Function                            | Modifiers    |
++-------------------------------------+--------------+
+| supportsInterface                   | []           |
+| hasRole                             | []           |
+| _checkRole                          | []           |
+| _checkRole                          | []           |
+| getRoleAdmin                        | []           |
+| grantRole                           | ['onlyRole'] |
+| revokeRole                          | ['onlyRole'] |
+| renounceRole                        | []           |
+| _setRoleAdmin                       | []           |
+| _grantRole                          | []           |
+| _revokeRole                         | []           |
+| supportsInterface                   | []           |
+| supportsInterface                   | []           |
+| hasRole                             | []           |
+| getRoleAdmin                        | []           |
+| grantRole                           | []           |
+| revokeRole                          | []           |
+| renounceRole                        | []           |
+| _msgSender                          | []           |
+| _msgData                            | []           |
+| _contextSuffixLength                | []           |
+| constructor                         | []           |
+| setCriticalParameter                | ['onlyRole'] |
+| slitherConstructorConstantVariables | []           |
++-------------------------------------+--------------+
+INFO:Slither:. analyzed (6 contracts)
+(code de sortie : 0)
