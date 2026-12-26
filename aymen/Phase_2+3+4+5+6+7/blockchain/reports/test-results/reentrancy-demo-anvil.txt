@@ -1,10 +1,4 @@
-commit: non enregistre (execution du 2026-12-25 dans un environnement de test, pas sur le PC d'Aymen ; a relancer apres le commit)
-forge: forge Version: 1.5.1-stable
-commande: forge script script/DemoReentrancy.s.sol --rpc-url http://127.0.0.1:8545 --broadcast --unlocked
-
-Compiling 19 files with Solc 0.8.28
-Solc 0.8.28 finished in 426.35ms
-Compiler run successful!
+No files changed, compilation skipped
 Script ran successfully.
 
 == Logs ==
@@ -21,11 +15,13 @@ Script ran successfully.
 
 Chain 31337
 
-Estimated gas price: 2.000000001 gwei
+Estimated max fee per gas: 2.000000001 gwei
+Estimated base fee per gas: 1 gwei
+Estimated max priority fee per gas: 0.000000001 gwei
 
-Estimated total gas used for script: 2192073
+Estimated total gas used for script: 2260655
 
-Estimated amount required: 0.004384146002192073 ETH
+Estimated amount required: 0.004521310002260655 ETH
 
 ==========================
 
@@ -33,14 +29,20 @@ Estimated amount required: 0.004384146002192073 ETH
 ==========================
 
 ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+forge : 
+Au caractère Ligne:2 : 158
++ ... $env:Path"; forge script script/DemoReentrancy.s.sol --rpc-url http:/ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Deployed contracts (chain 31337):
+  ReentrancyVault     0x8464135c8F25Da09e49BC8782676a84730C318bC
+  SecureVault         0x71C95911E9a5D330f4D621842EC243EE1343292e
+  ReentrancyAttacker  0x663F3ad617193148711d28f5334eE4Ed07016602
+  ReentrancyAttacker  0x8438Ad1C834623CfF278AB6829a248E37C2D7E3f
 
-Transactions saved to: /tmp/w/build/aymen/Phase_2+3+4+5+6+7/blockchain/broadcast/DemoReentrancy.s.sol/31337/run-latest.json
+Transactions saved to: C:/Users/LENOVO/Downloads/EtherShield_Aymen_E1/aymen/aymen/Phase_2+3+4+5+6+7/blockchain/broadcast\DemoReentrancy.s.sol\31337\run-latest.json
 
-Sensitive values saved to: /tmp/w/build/aymen/Phase_2+3+4+5+6+7/blockchain/cache/DemoReentrancy.s.sol/31337/run-latest.json
+Sensitive values saved to: C:/Users/LENOVO/Downloads/EtherShield_Aymen_E1/aymen/aymen/Phase_2+3+4+5+6+7/blockchain/cache\DemoReentrancy.s.sol\31337\run-latest.json
 
-
-commande: cast balance 0x8464135c8F25Da09e49BC8782676a84730C318bC --ether --rpc-url http://127.0.0.1:8545
-0.000000000000000000
-
-commande: cast balance 0x71C95911E9a5D330f4D621842EC243EE1343292e --ether --rpc-url http://127.0.0.1:8545
-10.000000000000000000
