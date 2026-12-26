@@ -145,5 +145,8 @@ Les alertes tx-origin et arbitrary-send-eth (ligne 27) ont la même cause racine
 - Slither n'a pas détecté Access Control, Signature Replay et Front-running : ce sont des erreurs de logique, pas des motifs de code connus.
 - Les 7 alertes restantes sur les contrats corrigés sont expliquées ci-dessus. Aucune ne correspond à une des six failles.
 - Une absence d'alerte ne prouve pas qu'un contrat est sûr. Les tests et la revue humaine restent nécessaires.
+## 8. Limites
+- L'audit porte uniquement sur les contrats du laboratoire.
+- Si un contrat change avant la fusion, il faut relancer Slither.
 
 

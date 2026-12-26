@@ -176,6 +176,7 @@ Commande utilisée dans chaque module : `forge test -vv`
 - Les tests d'exploitation comprennent aussi des tests d'usage normal sur le contrat vulnérable.
 - Chaque test de fuzzing utilise 256 essais.
 - Les sorties enregistrées par chaque étudiant sont dans le dossier `reports/test-results/` de son module.
+- Ces nombres viennent de Forge 1.5.1. Forge 1.11.0 compte les invariants d'un même contrat comme un seul test, donc le total affiché est plus petit : par exemple 18 pour Signature Replay. Les tests sont les mêmes.
 
 ## 7. Reproduire la démonstration
 
