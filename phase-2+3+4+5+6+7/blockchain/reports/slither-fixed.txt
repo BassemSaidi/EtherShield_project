@@ -1,0 +1,124 @@
+Date UTC : 2026-12-25T21:43:39Z
+Commit   : hors dépôt Git - relancer après commit
+Slither  : 0.11.6
+Périmètre (src/fixed uniquement) :
+332890b04c180170b1bb3159558ae5ecd97fb1e85b9d0071053f5d4a8ccf1e4e  src/fixed/SecureOwnerRegistry.sol
+
+===== slither . --filter-paths lib/ --disable-color =====
+'forge clean' running (wd: /tmp/tmp.PygUxEZzh4)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.PygUxEZzh4)
+INFO:Detectors:
+Detector: missing-zero-check
+SecureOwnerRegistry.transferFunds(address,uint256).to (src/fixed/SecureOwnerRegistry.sol#22) lacks a zero-check on :
+		- (success,None) = to.call{value: amount}() (src/fixed/SecureOwnerRegistry.sol#24)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in SecureOwnerRegistry.transferFunds(address,uint256) (src/fixed/SecureOwnerRegistry.sol#22-26):
+	- (success,None) = to.call{value: amount}() (src/fixed/SecureOwnerRegistry.sol#24)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Slither:. analyzed (4 contracts with 102 detectors), 2 result(s) found
+(code de sortie : 255)
+
+===== slither . --print vars-and-auth --disable-color =====
+'forge clean' running (wd: /tmp/tmp.PygUxEZzh4)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.PygUxEZzh4)
+INFO:Printers:
+Contract Ownable
++----------------------+-------------------------+--------------------------+
+| Function             | State variables written | Conditions on msg.sender |
++----------------------+-------------------------+--------------------------+
+| _msgSender           | []                      | []                       |
+| _msgData             | []                      | []                       |
+| _contextSuffixLength | []                      | []                       |
+| constructor          | ['_owner']              | []                       |
+| owner                | []                      | []                       |
+| _checkOwner          | []                      | []                       |
+| renounceOwnership    | ['_owner']              | []                       |
+| transferOwnership    | ['_owner']              | []                       |
+| _transferOwnership   | ['_owner']              | []                       |
++----------------------+-------------------------+--------------------------+
+
+Contract Ownable2Step
++----------------------+-----------------------------+--------------------------+
+| Function             | State variables written     | Conditions on msg.sender |
++----------------------+-----------------------------+--------------------------+
+| constructor          | ['_owner', '_pendingOwner'] | []                       |
+| owner                | []                          | []                       |
+| _checkOwner          | []                          | []                       |
+| renounceOwnership    | ['_owner', '_pendingOwner'] | []                       |
+| transferOwnership    | ['_owner', '_pendingOwner'] | []                       |
+| _transferOwnership   | ['_owner']                  | []                       |
+| _msgSender           | []                          | []                       |
+| _msgData             | []                          | []                       |
+| _contextSuffixLength | []                          | []                       |
+| pendingOwner         | []                          | []                       |
+| transferOwnership    | ['_pendingOwner']           | []                       |
+| _transferOwnership   | ['_owner', '_pendingOwner'] | []                       |
+| acceptOwnership      | ['_owner', '_pendingOwner'] | []                       |
++----------------------+-----------------------------+--------------------------+
+
+Contract Context
++----------------------+-------------------------+--------------------------+
+| Function             | State variables written | Conditions on msg.sender |
++----------------------+-------------------------+--------------------------+
+| _msgSender           | []                      | []                       |
+| _msgData             | []                      | []                       |
+| _contextSuffixLength | []                      | []                       |
++----------------------+-------------------------+--------------------------+
+
+Contract SecureOwnerRegistry
++----------------------+-----------------------------+--------------------------+
+| Function             | State variables written     | Conditions on msg.sender |
++----------------------+-----------------------------+--------------------------+
+| pendingOwner         | []                          | []                       |
+| transferOwnership    | ['_pendingOwner']           | []                       |
+| _transferOwnership   | ['_owner', '_pendingOwner'] | []                       |
+| acceptOwnership      | ['_owner', '_pendingOwner'] | []                       |
+| constructor          | ['_owner', '_pendingOwner'] | []                       |
+| owner                | []                          | []                       |
+| _checkOwner          | []                          | []                       |
+| renounceOwnership    | ['_owner', '_pendingOwner'] | []                       |
+| transferOwnership    | ['_owner', '_pendingOwner'] | []                       |
+| _transferOwnership   | ['_owner']                  | []                       |
+| _msgSender           | []                          | []                       |
+| _msgData             | []                          | []                       |
+| _contextSuffixLength | []                          | []                       |
+| constructor          | ['_owner']                  | []                       |
+| receive              | []                          | []                       |
+| transferFunds        | []                          | []                       |
++----------------------+-----------------------------+--------------------------+
+
+INFO:Slither:. analyzed (4 contracts)
+(code de sortie : 0)
+
+===== slither . --print modifiers --disable-color =====
+'forge clean' running (wd: /tmp/tmp.PygUxEZzh4)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.PygUxEZzh4)
+INFO:Printers:
+Contract SecureOwnerRegistry
++----------------------+---------------+
+| Function             | Modifiers     |
++----------------------+---------------+
+| pendingOwner         | []            |
+| transferOwnership    | ['onlyOwner'] |
+| _transferOwnership   | []            |
+| acceptOwnership      | []            |
+| constructor          | []            |
+| owner                | []            |
+| _checkOwner          | []            |
+| renounceOwnership    | ['onlyOwner'] |
+| transferOwnership    | ['onlyOwner'] |
+| _transferOwnership   | []            |
+| _msgSender           | []            |
+| _msgData             | []            |
+| _contextSuffixLength | []            |
+| constructor          | []            |
+| receive              | []            |
+| transferFunds        | ['onlyOwner'] |
++----------------------+---------------+
+INFO:Slither:. analyzed (4 contracts)
+(code de sortie : 0)

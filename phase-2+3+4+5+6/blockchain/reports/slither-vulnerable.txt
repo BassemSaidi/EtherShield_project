@@ -1,0 +1,65 @@
+Date UTC : 2026-12-25T21:43:39Z
+Commit   : hors dépôt Git - relancer après commit
+Slither  : 0.11.6
+Périmètre (src/vulnerable uniquement) :
+b5bbab80a6ae3e20e6ca97382cb617dc18051319f20edbe0dd8b9930d6e0aef9  src/vulnerable/TxOriginWallet.sol
+
+===== slither . --filter-paths lib/ --disable-color =====
+'forge clean' running (wd: /tmp/tmp.rgLkwJYSw4)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.rgLkwJYSw4)
+INFO:Detectors:
+Detector: arbitrary-send-eth
+TxOriginWallet.transferFunds(address,uint256) (src/vulnerable/TxOriginWallet.sol#24-29) sends eth to arbitrary user
+	Dangerous calls:
+	- (success,None) = to.call{value: amount}() (src/vulnerable/TxOriginWallet.sol#27)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#functions-that-send-ether-to-arbitrary-destinations
+INFO:Detectors:
+Detector: tx-origin
+TxOriginWallet.transferFunds(address,uint256) (src/vulnerable/TxOriginWallet.sol#24-29) uses tx.origin for authorization: tx.origin != owner (src/vulnerable/TxOriginWallet.sol#25)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#dangerous-usage-of-txorigin
+INFO:Detectors:
+Detector: missing-zero-check
+TxOriginWallet.transferFunds(address,uint256).to (src/vulnerable/TxOriginWallet.sol#24) lacks a zero-check on :
+		- (success,None) = to.call{value: amount}() (src/vulnerable/TxOriginWallet.sol#27)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-zero-address-validation
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in TxOriginWallet.transferFunds(address,uint256) (src/vulnerable/TxOriginWallet.sol#24-29):
+	- (success,None) = to.call{value: amount}() (src/vulnerable/TxOriginWallet.sol#27)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Slither:. analyzed (1 contracts with 102 detectors), 4 result(s) found
+(code de sortie : 255)
+
+===== slither . --print vars-and-auth --disable-color =====
+'forge clean' running (wd: /tmp/tmp.rgLkwJYSw4)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.rgLkwJYSw4)
+INFO:Printers:
+Contract TxOriginWallet
++---------------+-------------------------+--------------------------+
+| Function      | State variables written | Conditions on msg.sender |
++---------------+-------------------------+--------------------------+
+| constructor   | ['owner']               | []                       |
+| receive       | []                      | []                       |
+| transferFunds | []                      | []                       |
++---------------+-------------------------+--------------------------+
+
+INFO:Slither:. analyzed (1 contracts)
+(code de sortie : 0)
+
+===== slither . --print modifiers --disable-color =====
+'forge clean' running (wd: /tmp/tmp.rgLkwJYSw4)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.rgLkwJYSw4)
+INFO:Printers:
+Contract TxOriginWallet
++---------------+-----------+
+| Function      | Modifiers |
++---------------+-----------+
+| constructor   | []        |
+| receive       | []        |
+| transferFunds | []        |
++---------------+-----------+
+INFO:Slither:. analyzed (1 contracts)
+(code de sortie : 0)

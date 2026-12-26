@@ -1,0 +1,13 @@
+.env
+*.key
+broadcast/
+cache/
+out/
+node_modules/
+.venv/
+__pycache__/
+*.sqlite3
+.DS_Store
+# Dépendances réinstallées par scripts/setup.sh (retirer cette ligne si
+# l'équipe utilise des sous-modules Git dans blockchain/lib).
+blockchain/lib/

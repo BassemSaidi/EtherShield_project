@@ -1,0 +1,16 @@
+Date UTC : 2026-12-25T21:43:37Z
+Commit   : hors dépôt Git - relancer après commit
+forge Version: 1.11.0
+Commit SHA: a85487150c92bfc121bd8e574288c60373253c0c
+SHA-256 des sources :
+c4171517ce882a7cca771e41ec37b3899c155cc38c7340630b15429d18989ff8  test/learning/TxOriginVsMsgSender.t.sol
+Commande : forge test --match-path 'test/learning/TxOriginVsMsgSender.t.sol' -vv
+
+No files changed, compilation skipped
+
+Ran 2 tests for test/learning/TxOriginVsMsgSender.t.sol:TxOriginVsMsgSenderTest
+[PASS] test_DirectCall_SenderEqualsOrigin() (gas: 13050)
+[PASS] test_RelayedCall_SenderIsRelayButOriginIsUser() (gas: 20520)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 4.43ms (483.53µs CPU time)
+
+Ran 1 test suite in 5.22ms (4.43ms CPU time): 2 tests passed, 0 failed, 0 skipped (2 total tests)
