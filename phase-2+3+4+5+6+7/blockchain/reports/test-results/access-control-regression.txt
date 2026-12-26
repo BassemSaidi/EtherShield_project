@@ -1,5 +1,5 @@
-Date UTC : 2026-12-25T16:59:36Z
-Commit   : hors dépôt Git - relancer après commit
+Date UTC : 2026-12-26T22:28:09Z
+Commit   : c4de282debf9f2cf23491911c9a4e63c274ba16a
 forge Version: 1.11.0
 Commit SHA: a85487150c92bfc121bd8e574288c60373253c0c
 SHA-256 des sources :
@@ -22,6 +22,6 @@ Ran 7 tests for test/regression/AccessControlRegression.t.sol:AccessControlRegre
 [PASS] testRegression_RevokedRoleCannotEdit() (gas: 87182)
 [PASS] testRegression_UnauthorizedAccountRejected() (gas: 40062)
 [PASS] testRegression_ZeroAdminRejected() (gas: 120522)
-Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 1.75ms (1.34ms CPU time)
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 1.18ms (1.04ms CPU time)
 
-Ran 1 test suite in 7.04ms (1.75ms CPU time): 7 tests passed, 0 failed, 0 skipped (7 total tests)
+Ran 1 test suite in 4.59ms (1.18ms CPU time): 7 tests passed, 0 failed, 0 skipped (7 total tests)

@@ -1,19 +1,19 @@
-Date UTC : 2026-12-25T16:59:41Z
-Commit   : hors dépôt Git - relancer après commit
+Date UTC : 2026-12-26T22:28:08Z
+Commit   : c4de282debf9f2cf23491911c9a4e63c274ba16a
 Slither  : 0.11.6
 Source   : 120c9ff3af853db9cefac4123a4ca7b6dac0eea245a31b5220fb89c1d823c8c2  src/fixed/SecureRoleRegistry.sol
 
 ===== slither . --filter-paths lib/ --disable-color =====
-'forge clean' running (wd: /tmp/tmp.amYfWRbL8o)
+'forge clean' running (wd: /tmp/tmp.h0U6nYdWkB)
 'forge config --json' running
-'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.amYfWRbL8o)
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.h0U6nYdWkB)
 INFO:Slither:. analyzed (6 contracts with 102 detectors), 0 result(s) found
 (code de sortie : 0)
 
 ===== slither . --print vars-and-auth --disable-color =====
-'forge clean' running (wd: /tmp/tmp.amYfWRbL8o)
+'forge clean' running (wd: /tmp/tmp.h0U6nYdWkB)
 'forge config --json' running
-'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.amYfWRbL8o)
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.h0U6nYdWkB)
 INFO:Printers:
 Contract AccessControl
 +-------------------------------------+-------------------------+--------------------------+
@@ -112,9 +112,9 @@ INFO:Slither:. analyzed (6 contracts)
 (code de sortie : 0)
 
 ===== slither . --print modifiers --disable-color =====
-'forge clean' running (wd: /tmp/tmp.amYfWRbL8o)
+'forge clean' running (wd: /tmp/tmp.h0U6nYdWkB)
 'forge config --json' running
-'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.amYfWRbL8o)
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /tmp/tmp.h0U6nYdWkB)
 INFO:Printers:
 Contract SecureRoleRegistry
 +-------------------------------------+--------------+

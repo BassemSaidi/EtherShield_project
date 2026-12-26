@@ -1,5 +1,5 @@
-Date UTC : 2026-12-25T16:59:38Z
-Commit   : hors dépôt Git - relancer après commit
+Date UTC : 2026-12-26T22:28:10Z
+Commit   : c4de282debf9f2cf23491911c9a4e63c274ba16a
 forge Version: 1.11.0
 Commit SHA: a85487150c92bfc121bd8e574288c60373253c0c
 SHA-256 des sources :
@@ -25,15 +25,15 @@ AccessControlInvariantTest invariants:
 ╭----------------------+----------------------+-------+---------+----------╮
 | Contract             | Selector             | Calls | Reverts | Discards |
 +==========================================================================+
-| AccessControlHandler | grant                | 1029  | 0       | 0        |
+| AccessControlHandler | grant                | 1021  | 0       | 0        |
 |----------------------+----------------------+-------+---------+----------|
-| AccessControlHandler | revoke               | 998   | 0       | 0        |
+| AccessControlHandler | revoke               | 967   | 0       | 0        |
 |----------------------+----------------------+-------+---------+----------|
-| AccessControlHandler | setParameter         | 1036  | 0       | 0        |
+| AccessControlHandler | setParameter         | 1072  | 0       | 0        |
 |----------------------+----------------------+-------+---------+----------|
-| AccessControlHandler | tryGrantWithoutAdmin | 1033  | 0       | 0        |
+| AccessControlHandler | tryGrantWithoutAdmin | 1036  | 0       | 0        |
 ╰----------------------+----------------------+-------+---------+----------╯
 
-Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 537.24ms (535.20ms CPU time)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 302.71ms (301.04ms CPU time)
 
-Ran 1 test suite in 539.14ms (537.24ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)
+Ran 1 test suite in 304.08ms (302.71ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)

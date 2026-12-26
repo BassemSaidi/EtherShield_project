@@ -1,5 +1,5 @@
-Date UTC : 2026-12-25T16:59:37Z
-Commit   : hors dépôt Git - relancer après commit
+Date UTC : 2026-12-26T22:28:10Z
+Commit   : c4de282debf9f2cf23491911c9a4e63c274ba16a
 forge Version: 1.11.0
 Commit SHA: a85487150c92bfc121bd8e574288c60373253c0c
 SHA-256 des sources :
@@ -15,10 +15,10 @@ Commande : forge test --match-path 'test/fuzz/AccessControl*.t.sol' -vv
 No files changed, compilation skipped
 
 Ran 4 tests for test/fuzz/AccessControlFuzz.t.sol:AccessControlFuzzTest
-[PASS] testFuzz_AccountWithoutRoleCannotEdit(address,uint256) (runs: 256, μ: 37951, ~: 38012)
-[PASS] testFuzz_GrantRevokeSequence(address,uint8) (runs: 256, μ: 659973, ~: 649059)
-[PASS] testFuzz_GrantThenRevoke(address,uint256,uint256) (runs: 256, μ: 168235, ~: 168794)
-[PASS] testFuzz_NonAdminCannotGrant(address,address) (runs: 256, μ: 51583, ~: 51711)
-Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 20.53ms (47.57ms CPU time)
+[PASS] testFuzz_AccountWithoutRoleCannotEdit(address,uint256) (runs: 256, μ: 38022, ~: 38036)
+[PASS] testFuzz_GrantRevokeSequence(address,uint8) (runs: 256, μ: 661875, ~: 654841)
+[PASS] testFuzz_GrantThenRevoke(address,uint256,uint256) (runs: 256, μ: 168211, ~: 168698)
+[PASS] testFuzz_NonAdminCannotGrant(address,address) (runs: 256, μ: 51562, ~: 51711)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 13.30ms (28.65ms CPU time)
 
-Ran 1 test suite in 21.26ms (20.53ms CPU time): 4 tests passed, 0 failed, 0 skipped (4 total tests)
+Ran 1 test suite in 13.75ms (13.30ms CPU time): 4 tests passed, 0 failed, 0 skipped (4 total tests)
