@@ -1,0 +1,19 @@
+# Commit tested: 0e3d5bc | forge Version: 1.5.1-stable | run on Linux
+# Command: forge test --match-path test/regression/*.t.sol -vv
+No files changed, compilation skipped
+
+Ran 5 tests for test/regression/FrontRunningRegression.t.sol:FrontRunningRegressionTest
+[PASS] test_copiedCommitmentIsUseless() (gas: 68859)
+[PASS] test_copiedRevealFails_aliceWins() (gas: 70982)
+[PASS] test_lateCommitFails() (gas: 10625)
+[PASS] test_revealOutsideWindowFails() (gas: 40938)
+[PASS] test_wrongSaltFails() (gas: 41708)
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 490.55µs (263.03µs CPU time)
+
+Ran 3 tests for test/regression/PullPaymentsRegression.t.sol:PullPaymentsRegressionTest
+[PASS] test_cannotWithdrawTwice() (gas: 42507)
+[PASS] test_onlyOwnerCanAdd() (gas: 16560)
+[PASS] test_refuserDoesNotBlockAlice() (gas: 61309)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 205.19µs (77.15µs CPU time)
+
+Ran 2 test suites in 3.08ms (695.74µs CPU time): 8 tests passed, 0 failed, 0 skipped (8 total tests)

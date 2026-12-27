@@ -1,0 +1,21 @@
+'forge clean' running (wd: C:\Users\LENOVO\Downloads\EtherShield_Aymen_E1\aymen\aymen\Phase_2+3+4+5+6+7\blockchain)
+'forge config --json' running
+'forge build --build-info --deny never src\vulnerable\ReentrancyVault.sol' running (wd: C:\Users\LENOVO\Downloads\EtherShield_Aymen_E1\aymen\aymen\Phase_2+3+4+5+6+7\blockchain)
+INFO:Detectors:
+Detector: reentrancy-eth
+Reentrancy in ReentrancyVault.withdraw() (src/vulnerable/ReentrancyVault.sol#12-23):
+	External calls:
+	- (ok,None) = msg.sender.call{value: amount}() (src/vulnerable/ReentrancyVault.sol#19-20)
+	State variables written after the call(s):
+	- credits[msg.sender] = 0 (src/vulnerable/ReentrancyVault.sol#21-23)
+	ReentrancyVault.credits (src/vulnerable/ReentrancyVault.sol#5-6) can be used in cross function reentrancies:
+	- ReentrancyVault.credits (src/vulnerable/ReentrancyVault.sol#5-6)
+	- ReentrancyVault.deposit() (src/vulnerable/ReentrancyVault.sol#9-12)
+	- ReentrancyVault.withdraw() (src/vulnerable/ReentrancyVault.sol#12-23)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#reentrancy-vulnerabilities-1
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in ReentrancyVault.withdraw() (src/vulnerable/ReentrancyVault.sol#12-23):
+	- (ok,None) = msg.sender.call{value: amount}() (src/vulnerable/ReentrancyVault.sol#19-20)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Slither:src/vulnerable/ReentrancyVault.sol analyzed (1 contracts with 102 detectors), 2 result(s) found

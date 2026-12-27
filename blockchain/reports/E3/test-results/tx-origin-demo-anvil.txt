@@ -1,0 +1,17 @@
+Wallet vulnérable : 0x5FbDB2315678afecb367f032d93F642f64180aa3
+Wallet corrigé    : 0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512
+1) Avant l'attaque, chaque wallet contient 10 ETH
+   OK : vulnérable = 10 ETH
+   OK : corrigé = 10 ETH
+2) L'owner clique sur « claimReward » du contrat piégé
+status               1 (success)
+transactionHash      0x4581cd2d4f9d89d62bffe0dd945e3d92cff40a2f3f9108c237d57eef586e3fe4
+   OK : vulnérable = 0 ETH
+3) Même piège contre la version corrigée
+   Refusé : OwnableUnauthorizedAccount
+   OK : corrigé = 10 ETH
+4) L'owner transfère lui-même 1 ETH (appel direct)
+status               1 (success)
+transactionHash      0x68b92b82c9c8d6ae415bac71b68770564ab06741c4d7d745a73951d3dfdc2e4c
+   OK : corrigé = 9 ETH
+DÉMO TERMINÉE : toutes les vérifications sont passées.

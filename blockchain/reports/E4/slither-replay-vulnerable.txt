@@ -1,0 +1,4 @@
+'forge clean' running (wd: E:\4EME\S1\BLOCCHAINE\project\EtherShield_project\aziz\phase-2+3+4\blockchain)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: E:\4EME\S1\BLOCCHAINE\project\EtherShield_project\aziz\phase-2+3+4\blockchain)
+INFO:Slither:. analyzed (8 contracts with 102 detectors), 0 result(s) found

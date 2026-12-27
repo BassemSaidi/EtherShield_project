@@ -1,0 +1,45 @@
+# Commit tested: 0e3d5bc | forge Version: 1.5.1-stable | run on Linux
+# Command: forge test -vv
+No files changed, compilation skipped
+
+Ran 1 test for test/exploit/DenialOfServiceExploit.t.sol:DenialOfServiceExploitTest
+[PASS] test_exploit_oneRecipientBlocksEveryone() (gas: 317010)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 320.42µs (94.60µs CPU time)
+
+Ran 2 tests for test/exploit/FrontRunningExploit.t.sol:FrontRunningExploitTest
+[PASS] test_exploit_copiedTransactionWins() (gas: 34949)
+[PASS] test_normalOrder_aliceWins() (gas: 32785)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 151.12µs (71.11µs CPU time)
+
+Ran 5 tests for test/regression/FrontRunningRegression.t.sol:FrontRunningRegressionTest
+[PASS] test_copiedCommitmentIsUseless() (gas: 68859)
+[PASS] test_copiedRevealFails_aliceWins() (gas: 70982)
+[PASS] test_lateCommitFails() (gas: 10625)
+[PASS] test_revealOutsideWindowFails() (gas: 40938)
+[PASS] test_wrongSaltFails() (gas: 41708)
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 458.76µs (320.56µs CPU time)
+
+Ran 3 tests for test/regression/PullPaymentsRegression.t.sol:PullPaymentsRegressionTest
+[PASS] test_cannotWithdrawTwice() (gas: 42507)
+[PASS] test_onlyOwnerCanAdd() (gas: 16560)
+[PASS] test_refuserDoesNotBlockAlice() (gas: 61309)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 209.19µs (86.31µs CPU time)
+
+Ran 1 test for test/fuzz/Fuzz.t.sol:CommitRevealFuzzTest
+[PASS] testFuzz_revealOnlyInWindow(uint256,address,bytes32) (runs: 256, μ: 658557, ~: 653353)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 28.10ms (28.03ms CPU time)
+
+Ran 1 test for test/fuzz/Fuzz.t.sol:PaymentsInvariantTest
+[PASS] invariant_balanceMatchesCredits() (runs: 256, calls: 128000, reverts: 0)
+
+╭-----------------+----------+-------+---------+----------╮
+| Contract        | Selector | Calls | Reverts | Discards |
++=========================================================+
+| PaymentsHandler | add      | 64123 | 0       | 0        |
+|-----------------+----------+-------+---------+----------|
+| PaymentsHandler | withdraw | 63877 | 0       | 0        |
+╰-----------------+----------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 8.19s (8.19s CPU time)
+
+Ran 6 test suites in 8.20s (8.22s CPU time): 13 tests passed, 0 failed, 0 skipped (13 total tests)

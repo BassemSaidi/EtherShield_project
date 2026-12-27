@@ -1,0 +1,27 @@
+Date UTC : 2026-12-25T21:43:41Z
+Commit   : hors dépôt Git - relancer après commit
+forge Version: 1.11.0
+Commit SHA: a85487150c92bfc121bd8e574288c60373253c0c
+SHA-256 des sources :
+332890b04c180170b1bb3159558ae5ecd97fb1e85b9d0071053f5d4a8ccf1e4e  src/fixed/SecureOwnerRegistry.sol
+b5bbab80a6ae3e20e6ca97382cb617dc18051319f20edbe0dd8b9930d6e0aef9  src/vulnerable/TxOriginWallet.sol
+9b6b840dac103e0783ac7d870e9b79652d26aca08ac3d7b3dc2ec8a3be188720  test/exploit/TxOriginExploit.t.sol
+12c9abcf95a6a94c8337fc3d999129ce636f22e42083bd629464f93d1005a7bd  test/fuzz/TxOriginFuzz.t.sol
+6e1fd47a726da318b22147245dbbfcaaf274a1285dc3b13f081ff397d116b262  test/helpers/TxOriginIntermediary.sol
+2fa4fad9c3004c6ee56b02d976e073715f53a40f3c224dee442056046674fe0d  test/invariant/TxOriginInvariant.t.sol
+c4171517ce882a7cca771e41ec37b3899c155cc38c7340630b15429d18989ff8  test/learning/TxOriginVsMsgSender.t.sol
+8ec017ac28897c8fd92bd821c7cf9cd6d0e28882ce76bfe20390812b38cca94b  test/regression/TxOriginRegression.t.sol
+Commande : forge test --match-path 'test/regression/TxOrigin*.t.sol' -vv
+
+No files changed, compilation skipped
+
+Ran 6 tests for test/regression/TxOriginRegression.t.sol:TxOriginRegressionTest
+[PASS] testRegression_AttackerCannotTakeOwnership() (gas: 65813)
+[PASS] testRegression_AttackerDirectCallRejected() (gas: 35754)
+[PASS] testRegression_OnlyDirectAuthorizedCallerCanExecute() (gas: 110575)
+[PASS] testRegression_OwnerDirectCallStillWorks() (gas: 75143)
+[PASS] testRegression_OwnershipTransferNeedsAcceptance() (gas: 170619)
+[PASS] testRegression_ZeroOwnerRejected() (gas: 109101)
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 1.24ms (1.47ms CPU time)
+
+Ran 1 test suite in 4.24ms (1.24ms CPU time): 6 tests passed, 0 failed, 0 skipped (6 total tests)

@@ -1,0 +1,20 @@
+Vulnérable : 0x5FbDB2315678afecb367f032d93F642f64180aa3
+Corrigé    : 0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0
+1) Vulnérable, avant attaque
+   OK : valeur = 100
+2) L'attaquant (sans rôle) écrit 9999
+status               1 (success)
+transactionHash      0xce148a05a665cd55f1ec8e94efb65ce69d55d69f9bcc21ddad9d2a5a5d4fbe27
+   OK : valeur = 9999
+3) Même attaque sur la version corrigée
+   Refusé : AccessControlUnauthorizedAccount
+   OK : valeur = 100
+4) L'editor légitime écrit 150
+status               1 (success)
+transactionHash      0xd76bbbe92198f864f783b1eed0436ef31f4e0cd4f491ff3542905f45ba9f3d7c
+   OK : valeur = 150
+5) L'admin révoque l'editor, qui réessaie
+status               1 (success)
+   Refusé : AccessControlUnauthorizedAccount
+   OK : valeur = 150
+DÉMO TERMINÉE : toutes les vérifications sont passées.
