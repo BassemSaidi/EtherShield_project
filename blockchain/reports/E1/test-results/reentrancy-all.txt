@@ -1,0 +1,46 @@
+commit: 0a1cdf0f0ff8e97e3307877c044a2be39e526e46
+forge: forge Version: 1.11.0
+commande: forge test -vv
+
+Compiling 6 files with Solc 0.8.28
+Solc 0.8.28 finished in 1.91s
+Compiler run successful!
+
+Ran 1 test for test/exploit/Reentrancy.t.sol:ReentrancyExploitTest
+[PASS] test_Exploit_DrainsVault() (gas: 213881)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 966.50µs (403.60µs CPU time)
+
+Ran 2 tests for test/learning/MiniBank.t.sol:MiniBankTest
+[PASS] test_CannotWithdrawMoreThanBalance() (gas: 35570)
+[PASS] test_DepositAndWithdraw() (gas: 109636)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 1.85ms (920.80µs CPU time)
+
+Ran 3 tests for test/regression/SecureVault.t.sol:SecureVaultTest
+[PASS] test_CannotWithdrawTwice() (gas: 102350)
+[PASS] test_NormalWithdrawStillWorks() (gas: 64326)
+[PASS] test_ReentrancyIsBlocked() (gas: 537380)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 2.23ms (533.20µs CPU time)
+
+Ran 2 tests for test/fuzz/SecureVault.fuzz.t.sol:SecureVaultFuzzTest
+[PASS] testFuzz_AttackerGetsOnlyItsStake(uint256,uint256) (runs: 256, μ: 907086, ~: 907594)
+[PASS] testFuzz_DepositThenWithdraw(uint96) (runs: 256, μ: 433977, ~: 433977)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 79.52ms (152.39ms CPU time)
+
+Ran 1 test for test/invariant/SecureVault.invariant.t.sol:SecureVaultInvariantTest
+[PASS]
+SecureVaultInvariantTest invariants:
+[PASS] invariant_Accounting
+[PASS] invariant_BalanceEqualsCredits
+ SecureVaultInvariantTest invariants (runs: 64, calls: 2048, reverts: 0)
+
+╭--------------+----------+-------+---------+----------╮
+| Contract     | Selector | Calls | Reverts | Discards |
++======================================================+
+| VaultHandler | deposit  | 978   | 0       | 0        |
+|--------------+----------+-------+---------+----------|
+| VaultHandler | withdraw | 1070  | 0       | 0        |
+╰--------------+----------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 362.40ms (355.52ms CPU time)
+
+Ran 5 test suites in 367.23ms (446.97ms CPU time): 9 tests passed, 0 failed, 0 skipped (9 total tests)

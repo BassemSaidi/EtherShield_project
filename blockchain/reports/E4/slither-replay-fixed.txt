@@ -1,0 +1,10 @@
+'forge clean' running (wd: E:\4EME\S1\BLOCCHAINE\project\EtherShield_project\aziz\phase-2+3+4+5\blockchain)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: E:\4EME\S1\BLOCCHAINE\project\EtherShield_project\aziz\phase-2+3+4+5\blockchain)
+INFO:Detectors:
+Detector: timestamp
+SecureSignedRegistry.claimPoints(address,uint256,uint256,uint256,bytes) (src/fixed/SecureSignedRegistry.sol#33-51) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(block.timestamp <= deadline,Signature expiree) (src/fixed/SecureSignedRegistry.sol#37-38)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Slither:. analyzed (13 contracts with 102 detectors), 1 result(s) found

@@ -1,0 +1,9 @@
+'forge clean' running (wd: C:\Users\LENOVO\Downloads\EtherShield_Aymen_E1\aymen\aymen\Phase_2+3+4+5+6+7\blockchain)
+'forge config --json' running
+'forge build --build-info --deny never src\fixed\SecureVault.sol' running (wd: C:\Users\LENOVO\Downloads\EtherShield_Aymen_E1\aymen\aymen\Phase_2+3+4+5+6+7\blockchain)
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in SecureVault.withdraw() (src/fixed/SecureVault.sol#21-31):
+	- (ok,None) = msg.sender.call{value: amount}() (src/fixed/SecureVault.sol#28-30)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Slither:src/fixed/SecureVault.sol analyzed (1 contracts with 102 detectors), 1 result(s) found

@@ -1,0 +1,51 @@
+Compiling 82 files with Solc 0.8.28
+Solc 0.8.28 finished in 10.53s
+Compiler run successful!
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+   ╭▸ src/fixed/SecureCommitReveal.sol:26:17
+   │
+26 │         require(block.timestamp < commitEnd, "commit closed");
+   │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://book.getfoundry.sh/reference/forge/forge-lint#block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+   ╭▸ src/fixed/SecureCommitReveal.sol:31:17
+   │
+31 │         require(block.timestamp >= commitEnd && block.timestamp < revealEnd, "not reveal phase");
+   │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://book.getfoundry.sh/reference/forge/forge-lint#block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+   ╭▸ src/fixed/SecureCommitReveal.sol:31:49
+   │
+31 │         require(block.timestamp >= commitEnd && block.timestamp < revealEnd, "not reveal phase");
+   │                                                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://book.getfoundry.sh/reference/forge/forge-lint#block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+   ╭▸ src/fixed/SecureSignedRegistry.sol:38:17
+   │
+38 │         require(block.timestamp <= deadline, "Signature expiree");
+   │                 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://book.getfoundry.sh/reference/forge/forge-lint#block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+   ╭▸ test/fuzz/Fuzz.t.sol:24:25
+   │
+24 │         bool inWindow = block.timestamp >= game.commitEnd() && block.timestamp < game.revealEnd();
+   │                         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://book.getfoundry.sh/reference/forge/forge-lint#block-timestamp
+
+warning[block-timestamp]: usage of `block.timestamp` in a comparison may be manipulated by validators
+   ╭▸ test/fuzz/Fuzz.t.sol:24:64
+   │
+24 │         bool inWindow = block.timestamp >= game.commitEnd() && block.timestamp < game.revealEnd();
+   │                                                                ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://book.getfoundry.sh/reference/forge/forge-lint#block-timestamp
+

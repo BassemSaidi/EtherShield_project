@@ -1,0 +1,16 @@
+# Slither 0.11.6, contracts: fixed (run on Linux)
+INFO:Detectors:
+Detector: timestamp
+SecureCommitReveal.commit(bytes32) (src/fixed/SecureCommitReveal.sol#25-28) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(block.timestamp < commitEnd,commit closed) (src/fixed/SecureCommitReveal.sol#26)
+SecureCommitReveal.reveal(string,bytes32) (src/fixed/SecureCommitReveal.sol#30-36) uses timestamp for comparisons
+	Dangerous comparisons:
+	- require(bool,string)(block.timestamp >= commitEnd && block.timestamp < revealEnd,not reveal phase) (src/fixed/SecureCommitReveal.sol#31)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in SecurePullPayments.withdraw() (src/fixed/SecurePullPayments.sol#20-26):
+	- (ok,None) = msg.sender.call{value: amount}() (src/fixed/SecurePullPayments.sol#24)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Slither:. analyzed (14 contracts with 102 detectors), 3 result(s) found

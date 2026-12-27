@@ -1,0 +1,11 @@
+Mutation : onlyOwner remplacé par tx.origin == owner() (copie temporaire). Échecs ATTENDUS.
+regression : mutation DÉTECTÉE
+[FAIL: call reverted as expected, but without data] testRegression_AttackerDirectCallRejected() (gas: 35381)
+[FAIL: call reverted as expected, but without data] testRegression_OwnershipTransferNeedsAcceptance() (gas: 100535)
+[FAIL: next call did not revert as expected] testRegression_OnlyDirectAuthorizedCallerCanExecute() (gas: 49131)
+fuzz : mutation DÉTECTÉE
+[FAIL: call reverted as expected, but without data; counterexample: calldata=0xeed8fb6f000000000000000000000000000000000000000000000000000000000000be000000000000000000000000000000000000000000000000000
+[FAIL: next call did not revert as expected; counterexample: calldata=0x112610d2000000000000000000000000000000000000000000000000000000000000be0000000000000000000000000000000000000000000000000000000000
+invariant : mutation DÉTECTÉE
+[FAIL: assertion failed: 0 != 100000000000000000000] invariant_FundsMoveOnlyByOwner
+[FAIL: assertion failed: 1 != 0] invariant_NoUnauthorizedSuccess

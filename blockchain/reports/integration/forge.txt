@@ -1,0 +1,293 @@
+No files changed, compilation skipped
+
+Ran 4 tests for test/exploit/AccessControlExploit.t.sol:AccessControlExploitTest
+[PASS] testExploit_RevokedEditorStillChangesSetting() (gas: 24557)
+[PASS] testExploit_UnauthorizedAccountChangesSetting() (gas: 33082)
+[PASS] test_Baseline_AttackerCannotGrantRole() (gas: 11572)
+[PASS] test_Baseline_EditorChangesSetting() (gas: 18015)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 3.08ms (1.64ms CPU time)
+
+Ran 5 tests for test/regression/FrontRunningRegression.t.sol:FrontRunningRegressionTest
+[PASS] test_copiedCommitmentIsUseless() (gas: 63224)
+[PASS] test_copiedRevealFails_aliceWins() (gas: 65646)
+[PASS] test_lateCommitFails() (gas: 9607)
+[PASS] test_revealOutsideWindowFails() (gas: 37064)
+[PASS] test_wrongSaltFails() (gas: 37994)
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 896.41µs (325.91µs CPU time)
+
+Ran 1 test for test/exploit/DenialOfServiceExploit.t.sol:DenialOfServiceExploitTest
+[PASS] test_exploit_oneRecipientBlocksEveryone() (gas: 290483)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 234.66µs (82.21µs CPU time)
+
+Ran 2 tests for test/exploit/FrontRunningExploit.t.sol:FrontRunningExploitTest
+[PASS] test_exploit_copiedTransactionWins() (gas: 33291)
+[PASS] test_normalOrder_aliceWins() (gas: 31791)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 177.46µs (59.19µs CPU time)
+
+Ran 3 tests for test/regression/SecureVault.t.sol:SecureVaultTest
+[PASS] test_CannotWithdrawTwice() (gas: 69168)
+[PASS] test_NormalWithdrawStillWorks() (gas: 53093)
+[PASS] test_ReentrancyIsBlocked() (gas: 289740)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 401.43µs (111.23µs CPU time)
+
+Ran 1 test for test/exploit/Reentrancy.t.sol:ReentrancyExploitTest
+[PASS] test_Exploit_DrainsVault() (gas: 179914)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 5.80ms (5.09ms CPU time)
+
+Ran 6 tests for test/regression/TxOriginRegression.t.sol:TxOriginRegressionTest
+[PASS] testRegression_AttackerCannotTakeOwnership() (gas: 23317)
+[PASS] testRegression_AttackerDirectCallRejected() (gas: 14122)
+[PASS] testRegression_OnlyDirectAuthorizedCallerCanExecute() (gas: 67879)
+[PASS] testRegression_OwnerDirectCallStillWorks() (gas: 53511)
+[PASS] testRegression_OwnershipTransferNeedsAcceptance() (gas: 38075)
+[PASS] testRegression_ZeroOwnerRejected() (gas: 36144)
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 1.38ms (587.36µs CPU time)
+
+Ran 2 tests for test/learning/TxOriginVsMsgSender.t.sol:TxOriginVsMsgSenderTest
+[PASS] test_DirectCall_SenderEqualsOrigin() (gas: 11050)
+[PASS] test_RelayedCall_SenderIsRelayButOriginIsUser() (gas: 16520)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 242.72µs (41.01µs CPU time)
+
+Ran 7 tests for test/regression/AccessControlRegression.t.sol:AccessControlRegressionTest
+[PASS] testRegression_AdminIsNotEditorByDefault() (gas: 18859)
+[PASS] testRegression_AttackerCannotGrantItselfRole() (gas: 23864)
+[PASS] testRegression_EditorCanEdit() (gas: 22823)
+[PASS] testRegression_EditorCannotGrantRole() (gas: 25896)
+[PASS] testRegression_RevokedRoleCannotEdit() (gas: 29022)
+[PASS] testRegression_UnauthorizedAccountRejected() (gas: 18846)
+[PASS] testRegression_ZeroAdminRejected() (gas: 35946)
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 5.34ms (4.73ms CPU time)
+
+Ran 3 tests for test/exploit/SignatureReplayExploit.t.sol:SignatureReplayExploitTest
+[PASS] test_Exploit_SameSignatureUsedTwice() (gas: 54547)
+[PASS] test_NormalUse_GivesPointsOnce() (gas: 44323)
+[PASS] test_WrongSigner_IsRejected() (gas: 18638)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 14.56ms (14.20ms CPU time)
+
+Ran 2 tests for test/learning/MiniBank.t.sol:MiniBankTest
+[PASS] test_CannotWithdrawMoreThanBalance() (gas: 13231)
+[PASS] test_DepositAndWithdraw() (gas: 49563)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 14.93ms (91.06µs CPU time)
+
+Ran 5 tests for test/learning/MsgSenderRoles.t.sol:MsgSenderRolesTest
+[PASS] test_DeployerIsOwner() (gas: 5652)
+[PASS] test_EditorCanSetValue() (gas: 35570)
+[PASS] test_MsgSenderIsTheDirectCaller() (gas: 96429)
+[PASS] test_OwnerIsNotImplicitlyEditor() (gas: 10883)
+[PASS] test_StrangerIsRejected() (gas: 16358)
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 520.73µs (120.77µs CPU time)
+
+Ran 3 tests for test/regression/PullPaymentsRegression.t.sol:PullPaymentsRegressionTest
+[PASS] test_cannotWithdrawTwice() (gas: 41707)
+[PASS] test_onlyOwnerCanAdd() (gas: 15420)
+[PASS] test_refuserDoesNotBlockAlice() (gas: 59391)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 1.11ms (981.60µs CPU time)
+
+Ran 1 test for test/fuzz/Fuzz.t.sol:CommitRevealFuzzTest
+[PASS] testFuzz_revealOnlyInWindow(uint256,address,bytes32) (runs: 256, μ: 371046, ~: 364429)
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 73.67ms (73.60ms CPU time)
+
+Ran 3 tests for test/fuzz/TxOriginFuzz.t.sol:TxOriginFuzzTest
+[PASS] testFuzz_IntermediaryNeverGainsPrivilege(address,uint96) (runs: 256, μ: 373973, ~: 373973)
+[PASS] testFuzz_NonOwnerRejectedWhateverTheOrigin(address,address,address,uint96) (runs: 256, μ: 264018, ~: 264018)
+[PASS] testFuzz_OwnerTransfersAnyAvailableAmount(address,uint96,uint256) (runs: 256, μ: 296384, ~: 297717)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 111.78ms (100.83ms CPU time)
+
+Ran 9 tests for test/regression/SignatureReplayRegression.t.sol:SignatureReplayRegressionTest
+[PASS] test_ExpiredSignature_IsRejected() (gas: 18411)
+[PASS] test_FirstUse_IsAccepted() (gas: 70715)
+[PASS] test_ModifiedAmount_IsRejected() (gas: 24747)
+[PASS] test_NewSignature_IsAccepted() (gas: 80761)
+[PASS] test_OtherChain_IsRejected() (gas: 25302)
+[PASS] test_OtherContract_IsRejected() (gas: 641759)
+[PASS] test_ReplayWithNewNonce_IsRejected() (gas: 75254)
+[PASS] test_Replay_IsRejected() (gas: 71767)
+[PASS] test_WrongSigner_IsRejected() (gas: 24003)
+Suite result: ok. 9 passed; 0 failed; 0 skipped; finished in 4.60ms (3.90ms CPU time)
+
+Ran 3 tests for test/exploit/TxOriginExploit.t.sol:TxOriginExploitTest
+[PASS] testExploit_TxOrigin_IntermediateContractBypassesIntendedCallerCheck() (gas: 39379)
+[PASS] test_Baseline_AttackerAloneIsRejected() (gas: 19281)
+[PASS] test_Baseline_OwnerTransfersDirectly() (gas: 48788)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 851.43µs (477.99µs CPU time)
+
+Ran 4 tests for test/fuzz/AccessControlFuzz.t.sol:AccessControlFuzzTest
+[PASS] testFuzz_AccountWithoutRoleCannotEdit(address,uint256) (runs: 256, μ: 16766, ~: 16766)
+[PASS] testFuzz_GrantRevokeSequence(address,uint8) (runs: 256, μ: 93802, ~: 98306)
+[PASS] testFuzz_GrantThenRevoke(address,uint256,uint256) (runs: 256, μ: 43007, ~: 43034)
+[PASS] testFuzz_NonAdminCannotGrant(address,address) (runs: 256, μ: 22774, ~: 22774)
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 188.37ms (229.07ms CPU time)
+
+Ran 2 tests for test/fuzz/SecureVault.fuzz.t.sol:SecureVaultFuzzTest
+[PASS] testFuzz_AttackerGetsOnlyItsStake(uint256,uint256) (runs: 256, μ: 457148, ~: 457327)
+[PASS] testFuzz_DepositThenWithdraw(uint96) (runs: 256, μ: 193376, ~: 193376)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 338.57ms (338.31ms CPU time)
+
+Ran 1 test for test/fuzz/Fuzz.t.sol:PaymentsInvariantTest
+[PASS] invariant_balanceMatchesCredits() (runs: 128, calls: 4096, reverts: 0)
+
+╭-----------------+----------+-------+---------+----------╮
+| Contract        | Selector | Calls | Reverts | Discards |
++=========================================================+
+| PaymentsHandler | add      | 2068  | 0       | 0        |
+|-----------------+----------+-------+---------+----------|
+| PaymentsHandler | withdraw | 2028  | 0       | 0        |
+╰-----------------+----------+-------+---------+----------╯
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 1.21s (1.21s CPU time)
+
+Ran 2 tests for test/invariant/SecureVault.invariant.t.sol:SecureVaultInvariantTest
+[PASS] invariant_Accounting() (runs: 128, calls: 4096, reverts: 0)
+
+╭--------------+----------+-------+---------+----------╮
+| Contract     | Selector | Calls | Reverts | Discards |
++======================================================+
+| VaultHandler | deposit  | 2068  | 0       | 0        |
+|--------------+----------+-------+---------+----------|
+| VaultHandler | withdraw | 2028  | 0       | 0        |
+╰--------------+----------+-------+---------+----------╯
+
+[PASS] invariant_BalanceEqualsCredits() (runs: 128, calls: 4096, reverts: 0)
+
+╭--------------+----------+-------+---------+----------╮
+| Contract     | Selector | Calls | Reverts | Discards |
++======================================================+
+| VaultHandler | deposit  | 2068  | 0       | 0        |
+|--------------+----------+-------+---------+----------|
+| VaultHandler | withdraw | 2028  | 0       | 0        |
+╰--------------+----------+-------+---------+----------╯
+
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 1.87s (2.07s CPU time)
+
+Ran 5 tests for test/fuzz/SignatureReplayFuzz.t.sol:SignatureReplayFuzzTest
+[PASS] testFuzz_ExpiredIsRejected(address,uint256,uint256) (runs: 256, μ: 14360, ~: 14617)
+[PASS] testFuzz_ModifiedAmountIsRejected(address,uint256,uint256) (runs: 256, μ: 20916, ~: 20916)
+[PASS] testFuzz_SignatureWorksOnlyOnce(address,uint256,uint256) (runs: 256, μ: 68501, ~: 68508)
+[PASS] testFuzz_WrongNonceIsRejected(address,uint256,uint256) (runs: 256, μ: 16172, ~: 16169)
+[PASS] testFuzz_WrongSignerIsRejected(uint256,address,uint256) (runs: 256, μ: 21693, ~: 21674)
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 2.64s (1.42s CPU time)
+
+Ran 3 tests for test/invariant/AccessControlInvariant.t.sol:AccessControlInvariantTest
+[PASS] invariant_EditorsAreNeverBlocked() (runs: 128, calls: 4096, reverts: 0)
+
+╭----------------------+----------------------+-------+---------+----------╮
+| Contract             | Selector             | Calls | Reverts | Discards |
++==========================================================================+
+| AccessControlHandler | grant                | 1039  | 0       | 0        |
+|----------------------+----------------------+-------+---------+----------|
+| AccessControlHandler | revoke               | 1043  | 0       | 0        |
+|----------------------+----------------------+-------+---------+----------|
+| AccessControlHandler | setParameter         | 994   | 0       | 0        |
+|----------------------+----------------------+-------+---------+----------|
+| AccessControlHandler | tryGrantWithoutAdmin | 1020  | 0       | 0        |
+╰----------------------+----------------------+-------+---------+----------╯
+
+[PASS] invariant_OnlyEditorsChangeParameter() (runs: 128, calls: 4096, reverts: 0)
+
+╭----------------------+----------------------+-------+---------+----------╮
+| Contract             | Selector             | Calls | Reverts | Discards |
++==========================================================================+
+| AccessControlHandler | grant                | 1039  | 0       | 0        |
+|----------------------+----------------------+-------+---------+----------|
+| AccessControlHandler | revoke               | 1043  | 0       | 0        |
+|----------------------+----------------------+-------+---------+----------|
+| AccessControlHandler | setParameter         | 994   | 0       | 0        |
+|----------------------+----------------------+-------+---------+----------|
+| AccessControlHandler | tryGrantWithoutAdmin | 1020  | 0       | 0        |
+╰----------------------+----------------------+-------+---------+----------╯
+
+[PASS] invariant_RolesMatchAdminDecisions() (runs: 128, calls: 4096, reverts: 0)
+
+╭----------------------+----------------------+-------+---------+----------╮
+| Contract             | Selector             | Calls | Reverts | Discards |
++==========================================================================+
+| AccessControlHandler | grant                | 1039  | 0       | 0        |
+|----------------------+----------------------+-------+---------+----------|
+| AccessControlHandler | revoke               | 1043  | 0       | 0        |
+|----------------------+----------------------+-------+---------+----------|
+| AccessControlHandler | setParameter         | 994   | 0       | 0        |
+|----------------------+----------------------+-------+---------+----------|
+| AccessControlHandler | tryGrantWithoutAdmin | 1020  | 0       | 0        |
+╰----------------------+----------------------+-------+---------+----------╯
+
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 2.71s (4.31s CPU time)
+
+Ran 3 tests for test/invariant/TxOriginInvariant.t.sol:TxOriginInvariantTest
+[PASS] invariant_FundsMoveOnlyByOwner() (runs: 128, calls: 4096, reverts: 0)
+
+╭-----------------+--------------+-------+---------+----------╮
+| Contract        | Selector     | Calls | Reverts | Discards |
++=============================================================+
+| TxOriginHandler | acceptOwner  | 1060  | 0       | 0        |
+|-----------------+--------------+-------+---------+----------|
+| TxOriginHandler | directCall   | 1040  | 0       | 0        |
+|-----------------+--------------+-------+---------+----------|
+| TxOriginHandler | indirectCall | 937   | 0       | 0        |
+|-----------------+--------------+-------+---------+----------|
+| TxOriginHandler | proposeOwner | 1059  | 0       | 0        |
+╰-----------------+--------------+-------+---------+----------╯
+
+[PASS] invariant_NoUnauthorizedSuccess() (runs: 128, calls: 4096, reverts: 0)
+
+╭-----------------+--------------+-------+---------+----------╮
+| Contract        | Selector     | Calls | Reverts | Discards |
++=============================================================+
+| TxOriginHandler | acceptOwner  | 1060  | 0       | 0        |
+|-----------------+--------------+-------+---------+----------|
+| TxOriginHandler | directCall   | 1040  | 0       | 0        |
+|-----------------+--------------+-------+---------+----------|
+| TxOriginHandler | indirectCall | 937   | 0       | 0        |
+|-----------------+--------------+-------+---------+----------|
+| TxOriginHandler | proposeOwner | 1059  | 0       | 0        |
+╰-----------------+--------------+-------+---------+----------╯
+
+[PASS] invariant_OwnerMatchesModel() (runs: 128, calls: 4096, reverts: 0)
+
+╭-----------------+--------------+-------+---------+----------╮
+| Contract        | Selector     | Calls | Reverts | Discards |
++=============================================================+
+| TxOriginHandler | acceptOwner  | 1060  | 0       | 0        |
+|-----------------+--------------+-------+---------+----------|
+| TxOriginHandler | directCall   | 1040  | 0       | 0        |
+|-----------------+--------------+-------+---------+----------|
+| TxOriginHandler | indirectCall | 937   | 0       | 0        |
+|-----------------+--------------+-------+---------+----------|
+| TxOriginHandler | proposeOwner | 1059  | 0       | 0        |
+╰-----------------+--------------+-------+---------+----------╯
+
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 2.71s (3.54s CPU time)
+
+Ran 3 tests for test/invariant/SignatureReplayInvariant.t.sol:SignatureReplayInvariantTest
+[PASS] invariant_NoReplaySucceeds() (runs: 128, calls: 4096, reverts: 0)
+
+╭---------------+----------+-------+---------+----------╮
+| Contract      | Selector | Calls | Reverts | Discards |
++=======================================================+
+| ReplayHandler | claim    | 1995  | 0       | 0        |
+|---------------+----------+-------+---------+----------|
+| ReplayHandler | replay   | 2101  | 0       | 0        |
+╰---------------+----------+-------+---------+----------╯
+
+[PASS] invariant_NonceEqualsSignaturesUsed() (runs: 128, calls: 4096, reverts: 0)
+
+╭---------------+----------+-------+---------+----------╮
+| Contract      | Selector | Calls | Reverts | Discards |
++=======================================================+
+| ReplayHandler | claim    | 1995  | 0       | 0        |
+|---------------+----------+-------+---------+----------|
+| ReplayHandler | replay   | 2101  | 0       | 0        |
+╰---------------+----------+-------+---------+----------╯
+
+[PASS] invariant_PointsEqualAuthorized() (runs: 128, calls: 4096, reverts: 0)
+
+╭---------------+----------+-------+---------+----------╮
+| Contract      | Selector | Calls | Reverts | Discards |
++=======================================================+
+| ReplayHandler | claim    | 1995  | 0       | 0        |
+|---------------+----------+-------+---------+----------|
+| ReplayHandler | replay   | 2101  | 0       | 0        |
+╰---------------+----------+-------+---------+----------╯
+
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 2.72s (4.99s CPU time)
+
+Ran 25 test suites in 2.73s (14.62s CPU time): 83 tests passed, 0 failed, 0 skipped (83 total tests)
